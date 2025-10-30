@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base reset & font */
+@layer base {
+  * {
+    @apply box-border m-0 p-0;
+  }
+  body {
+    @apply font-sans bg-[#f5f7fb] text-[#111827] leading-relaxed;
+  }
+}
